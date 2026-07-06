@@ -1,0 +1,243 @@
+.ckn {
+    display: flex;
+    padding: 20px;
+    height: 500px;
+    background-image: url(images\ \(4\).jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+.h1 {
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    font-style: italic;
+    text-shadow: 20px 20px 10px;
+    color: rgba(182, 119, 10, 0.829);
+
+}
+
+p {
+    display: flex;
+    justify-content: center;
+    color: rgb(241, 241, 241);
+    font-size: 30px;
+}
+
+.ppp button {
+    /* margin: 110px; */
+    padding: 20px;
+    border-radius: 20px;
+    background-color: rgb(1, 9, 3);
+    color: aliceblue;
+
+}
+
+.ppp button:hover {
+    border: 20px 25px;
+    background-color: rgb(141, 60, 10);
+}
+
+.a {
+    margin-top: 20px;
+}
+
+body {
+    background-color: rgb(180, 180, 80);
+}
+
+.Shawarmapp {
+    margin: 20px;
+    border: 5px solid rgb(180, 180, 80);
+    border-radius: 50px;
+    box-shadow: 20px 20px 50px;
+}
+
+.Shawarma {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.cc button {
+    border-radius: 10px;
+    margin: 20px;
+    padding: 10px;
+    box-shadow: 20px 20px 40px;
+    background-color: aqua;
+
+}
+
+.Shawarma button:hover {
+    border: 2px solid;
+    background-color: rgb(0, 0, 0);
+    color: bisque;
+}
+
+.aaa {
+    font-size: 55px;
+    background-color: beige;
+    font-style: italic;
+}
+
+.grilled {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    padding: 20px;
+    gap: 50px;
+}
+
+.grill {
+    flex: 1;
+}
+
+
+.grilll {
+    border: 5px solid rgb(180, 180, 80);
+    border-radius: 50px;
+    box-shadow: 20px 20px 20px;
+}
+
+.g {
+    font-size: 55px;
+    border: 1px solid rgb(180, 180, 80);
+    background-color: azure;
+}
+
+.grill button {
+    margin: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 20px 20px 40px;
+    background-color: aqua;
+}
+
+.grill button:hover {
+    background-color: black;
+    color: bisque;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.q {
+    font-size: 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 30px;
+    font-size: 30px;
+}
+
+.y {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.x,
+.z {
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.y img {
+    width: 300px;
+    height: 300px;
+}
+
+.n {
+    display: flex;
+    justify-content: center;
+    border: 5px double rgb(167, 20, 20);
+    background-color: beige;
+
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    padding: 20px;
+
+
+}
+
+form {
+    display: grid;
+    gap: 20px;
+    border: 2px double rgb(153, 66, 8);
+    background-color: rgba(117, 201, 57, 0.868);
+    padding: 10px;
+    margin: 20px;
+    border-radius: 30px;
+    box-shadow: 25px 25px 30px;
+}
+
+input {
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgb(76, 138, 111);
+    color: rgb(0, 0, 0);
+
+}
+
+button {
+    border-radius: 30px;
+    background-color: rgba(223, 9, 9, 0.632);
+}
+
+form button:hover {
+    background-color: black;
+    color: bisque;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+form input:hover {
+    border: 2px solid;
+    background-color: rgb(7, 7, 6);
+    color: bisque;
+
+}
+
+.B {
+    display: flex;
+    justify-content: center;
+}
+
+.t,
+.l,
+.h,
+.m {
+    border: solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 30px;
+    padding: 30px;
+    background-color: bisque;
+}
+
+.zzz {
+    display: flex;
+    justify-content: left;
+    border: 5dx dotted red;
+}
+
+.zzz {
+    display: flex;
+    gap: 50px;
+    padding: 20px;
+    /* height: 375px; */
+    /* flex: 1; */
+}
